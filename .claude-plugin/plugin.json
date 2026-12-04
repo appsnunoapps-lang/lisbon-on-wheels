@@ -1,0 +1,12 @@
+{
+  "name": "lisbon-on-wheels",
+  "version": "0.1.0",
+  "description": "Discover and book private tours from Lisbon with Lisbon on Wheels: Sintra, Cascais, Arrábida, Évora, Fátima, Porto & Douro and more.",
+  "author": {
+    "name": "Lisbon on Wheels"
+  },
+  "homepage": "https://lisbononwheels.com",
+  "repository": "https://github.com/appsnunoapps-lang/lisbon-on-wheels",
+  "license": "MIT",
+  "keywords": ["lisbon", "sintra", "tours", "portugal", "private tours", "travel"]
+}
